@@ -1,4 +1,4 @@
-# Bienvenue sur le Wiki "Efficacité et Télémétrie sur un Réfrégérateur."
+# Bienvenue sur le Wiki "Efficacité et Télémétrie sur un Réfrigérateur."
 
 ### Liens Utiles 
 [Controlleur WEMOS WIKI](https://wiki.wemos.cc/products:d1:d1_mini) / 
